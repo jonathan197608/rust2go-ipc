@@ -6,6 +6,7 @@ rust-version = "1.71"
 license = "MIT"
 description = "Drop-in rust2go replacement: Rust in main process, Go in child process over IPC"
 documentation = "https://docs.rs/rust2go-ipc"
+repository = "https://github.com/jonathan197608/rust2go-ipc"
 readme = "README.md"
 keywords = ["ffi", "ipc", "rust2go", "go", "interop"]
 categories = ["development-tools::ffi"]
